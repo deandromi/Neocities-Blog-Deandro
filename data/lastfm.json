@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "generatedAt": "2026-11-29T17:46:02.686089Z",
+  "generatedAt": "2026-11-30T00:08:03.638768Z",
   "username": "Deandro",
   "profileUrl": "https://www.last.fm/user/Deandro",
   "user": {
@@ -22,12 +22,6 @@
   "activity": {
     "days": 30,
     "points": [
-      {
-        "date": "2026-10-31",
-        "label": "31 October",
-        "shortLabel": "31 Oct",
-        "count": 64
-      },
       {
         "date": "2026-11-01",
         "label": "1 November",
@@ -201,6 +195,12 @@
         "label": "29 November",
         "shortLabel": "29 Nov",
         "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "30 November",
+        "shortLabel": "30 Nov",
+        "count": 0
       }
     ]
   },
@@ -214,21 +214,9 @@
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "The Kinks",
-          "playcount": 11,
-          "url": "https://www.last.fm/music/The+Kinks",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "Nick Drake",
           "playcount": 7,
           "url": "https://www.last.fm/music/Nick+Drake",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
-          "name": "Talking Heads",
-          "playcount": 7,
-          "url": "https://www.last.fm/music/Talking+Heads",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -244,27 +232,33 @@
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "The Feelies",
-          "playcount": 4,
-          "url": "https://www.last.fm/music/The+Feelies",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
-          "name": "Scott Walker",
-          "playcount": 3,
-          "url": "https://www.last.fm/music/Scott+Walker",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "The Beatles",
           "playcount": 3,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
+          "name": "Bob Dylan",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/Bob+Dylan",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
           "name": "Dominic Fike",
-          "playcount": 2,
+          "playcount": 1,
           "url": "https://www.last.fm/music/Dominic+Fike",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
+          "name": "Fleetwood Mac",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/Fleetwood+Mac",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
+          "name": "The Feelies",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/The+Feelies",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         }
       ],
@@ -277,25 +271,11 @@
           "artist": "Bert Jansch"
         },
         {
-          "name": "Something Else By The Kinks",
-          "playcount": 11,
-          "url": "https://www.last.fm/music/The+Kinks/Something+Else+By+The+Kinks",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/372350531b254be2ae150e01e4e69339.png",
-          "artist": "The Kinks"
-        },
-        {
           "name": "Bryter Layter",
           "playcount": 7,
           "url": "https://www.last.fm/music/Nick+Drake/Bryter+Layter",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ad656836a06e4267858d105ddd13fe04.png",
           "artist": "Nick Drake"
-        },
-        {
-          "name": "Stop Making Sense (Live)",
-          "playcount": 7,
-          "url": "https://www.last.fm/music/Talking+Heads/Stop+Making+Sense+(Live)",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/da3f1399afe7af93d8995529ab48667a.png",
-          "artist": "Talking Heads"
         },
         {
           "name": "Between The Buttons (US Version)",
@@ -312,13 +292,6 @@
           "artist": "George Harrison"
         },
         {
-          "name": "Crazy Rhythms",
-          "playcount": 4,
-          "url": "https://www.last.fm/music/The+Feelies/Crazy+Rhythms",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2482d82d56d840edaa40677f02741f41.png",
-          "artist": "The Feelies"
-        },
-        {
           "name": "Revolver (2022 Mix)",
           "playcount": 3,
           "url": "https://www.last.fm/music/The+Beatles/Revolver+(2022+Mix)",
@@ -326,41 +299,48 @@
           "artist": "The Beatles"
         },
         {
+          "name": "Bert at the BBC",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/Bert+Jansch/Bert+at+the+BBC",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ab9a55715497c79ad0696583ff5e8c17.jpg",
+          "artist": "Bert Jansch"
+        },
+        {
+          "name": "John Wesley Harding",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/Bob+Dylan/John+Wesley+Harding",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/08a9db76c8d1cb8e1087e81c910f1197.jpg",
+          "artist": "Bob Dylan"
+        },
+        {
           "name": "How To Quit Smoking",
-          "playcount": 2,
+          "playcount": 1,
           "url": "https://www.last.fm/music/Dominic+Fike/How+To+Quit+Smoking",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4e4e7bffcef9a4fb42371febf16b02ab.jpg",
           "artist": "Dominic Fike"
         },
         {
-          "name": "Scott 2",
-          "playcount": 2,
-          "url": "https://www.last.fm/music/Scott+Walker/Scott+2",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/903e0d179d4f46d1ab4fbc5ae0f3054a.png",
-          "artist": "Scott Walker"
+          "name": "Fleetwood Mac (Deluxe Edition)",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/Fleetwood+Mac/Fleetwood+Mac+(Deluxe+Edition)",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a469de76deff33af6b7661a51db05c42.png",
+          "artist": "Fleetwood Mac"
+        },
+        {
+          "name": "All Things Must Pass (50th Anniversary)",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/George+Harrison/All+Things+Must+Pass+(50th+Anniversary)",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/043e3c73ff943f5aafdc350f7616ac00.jpg",
+          "artist": "George Harrison"
         }
       ],
       "tracks": [
-        {
-          "name": "Pangea",
-          "playcount": 2,
-          "url": "https://www.last.fm/music/Dominic+Fike/_/Pangea",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Dominic Fike"
-        },
         {
           "name": "My Sweet Lord (2020 Mix)",
           "playcount": 2,
           "url": "https://www.last.fm/music/George+Harrison/_/My+Sweet+Lord+(2020+Mix)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
           "artist": "George Harrison"
-        },
-        {
-          "name": "Fa Cé-La",
-          "playcount": 2,
-          "url": "https://www.last.fm/music/The+Feelies/_/Fa+C%C3%A9-La",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "The Feelies"
         },
         {
           "name": "Alice's Wonderland",
@@ -410,6 +390,20 @@
           "url": "https://www.last.fm/music/Bert+Jansch/_/Finches",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
           "artist": "Bert Jansch"
+        },
+        {
+          "name": "High Days",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/Bert+Jansch/_/High+Days",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+          "artist": "Bert Jansch"
+        },
+        {
+          "name": "I Have No Time",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/Bert+Jansch/_/I+Have+No+Time",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+          "artist": "Bert Jansch"
         }
       ]
     },
@@ -434,12 +428,6 @@
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "Fleetwood Mac",
-          "playcount": 33,
-          "url": "https://www.last.fm/music/Fleetwood+Mac",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "Talking Heads",
           "playcount": 29,
           "url": "https://www.last.fm/music/Talking+Heads",
@@ -452,15 +440,21 @@
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "George Harrison",
+          "name": "Fleetwood Mac",
           "playcount": 25,
-          "url": "https://www.last.fm/music/George+Harrison",
+          "url": "https://www.last.fm/music/Fleetwood+Mac",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
           "name": "Devo",
           "playcount": 22,
           "url": "https://www.last.fm/music/Devo",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
+          "name": "George Harrison",
+          "playcount": 22,
+          "url": "https://www.last.fm/music/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -479,7 +473,7 @@
       "albums": [
         {
           "name": "Fleetwood Mac (Deluxe Edition)",
-          "playcount": 32,
+          "playcount": 24,
           "url": "https://www.last.fm/music/Fleetwood+Mac/Fleetwood+Mac+(Deluxe+Edition)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a469de76deff33af6b7661a51db05c42.png",
           "artist": "Fleetwood Mac"
@@ -551,17 +545,10 @@
       "tracks": [
         {
           "name": "Say You Love Me (2017 Remaster)",
-          "playcount": 13,
+          "playcount": 12,
           "url": "https://www.last.fm/music/Fleetwood+Mac/_/Say+You+Love+Me+(2017+Remaster)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
           "artist": "Fleetwood Mac"
-        },
-        {
-          "name": "My Sweet Lord (2020 Mix)",
-          "playcount": 7,
-          "url": "https://www.last.fm/music/George+Harrison/_/My+Sweet+Lord+(2020+Mix)",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "George Harrison"
         },
         {
           "name": "Hey Bulldog (Remastered 2009)",
@@ -592,18 +579,11 @@
           "artist": "Dominic Fike"
         },
         {
-          "name": "Over My Head (2017 Remaster)",
+          "name": "My Sweet Lord (2020 Mix)",
           "playcount": 4,
-          "url": "https://www.last.fm/music/Fleetwood+Mac/_/Over+My+Head+(2017+Remaster)",
+          "url": "https://www.last.fm/music/George+Harrison/_/My+Sweet+Lord+(2020+Mix)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Fleetwood Mac"
-        },
-        {
-          "name": "Warm Ways (2017 Remaster)",
-          "playcount": 4,
-          "url": "https://www.last.fm/music/Fleetwood+Mac/_/Warm+Ways+(2017+Remaster)",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Fleetwood Mac"
+          "artist": "George Harrison"
         },
         {
           "name": "Blue Letter (2017 Remaster)",
@@ -613,11 +593,25 @@
           "artist": "Fleetwood Mac"
         },
         {
-          "name": "Sugar Daddy (2017 Remaster)",
+          "name": "Warm Ways (2017 Remaster)",
           "playcount": 3,
-          "url": "https://www.last.fm/music/Fleetwood+Mac/_/Sugar+Daddy+(2017+Remaster)",
+          "url": "https://www.last.fm/music/Fleetwood+Mac/_/Warm+Ways+(2017+Remaster)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
           "artist": "Fleetwood Mac"
+        },
+        {
+          "name": "Making Flippy Floppy (Live)",
+          "playcount": 3,
+          "url": "https://www.last.fm/music/Talking+Heads/_/Making+Flippy+Floppy+(Live)",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+          "artist": "Talking Heads"
+        },
+        {
+          "name": "The Ballad of John and Yoko",
+          "playcount": 3,
+          "url": "https://www.last.fm/music/The+Beatles/_/The+Ballad+of+John+and+Yoko",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+          "artist": "The Beatles"
         }
       ]
     },
@@ -631,7 +625,7 @@
         },
         {
           "name": "The Beatles",
-          "playcount": 174,
+          "playcount": 173,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -1041,7 +1035,7 @@
       "artists": [
         {
           "name": "George Harrison",
-          "playcount": 4003,
+          "playcount": 4002,
           "url": "https://www.last.fm/music/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -1059,7 +1053,7 @@
         },
         {
           "name": "The Beatles",
-          "playcount": 1098,
+          "playcount": 1097,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
