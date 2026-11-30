@@ -1,23 +1,23 @@
 window.DEANDRO_LASTFM_DATA = {
   "status": "ready",
-  "generatedAt": "2026-11-30T08:12:24.703203Z",
+  "generatedAt": "2026-11-30T22:29:17.502987Z",
   "username": "Deandro",
   "profileUrl": "https://www.last.fm/user/Deandro",
   "user": {
-    "playcount": 28117,
-    "artistCount": 396,
-    "albumCount": 1059,
-    "trackCount": 5212,
+    "playcount": 28130,
+    "artistCount": 397,
+    "albumCount": 1060,
+    "trackCount": 5217,
     "registeredAt": "2025-01-23T14:23:30Z"
   },
   "nowPlaying": {
-    "name": "Day Is Done",
-    "artist": "Nick Drake",
-    "album": "Five Leaves Left",
-    "url": "https://www.last.fm/music/Nick+Drake/_/Day+Is+Done",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eb968db6df642125c2cec2d2b0042187.png",
+    "name": "Tonight We Fly",
+    "artist": "20/20",
+    "album": "20/20",
+    "url": "https://www.last.fm/music/20%2F20/_/Tonight+We+Fly",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/740aa8bffc558b56aa01121790fc24f8.jpg",
     "nowPlaying": false,
-    "playedAt": "2026-11-30T07:27:36Z"
+    "playedAt": "2026-11-30T10:43:11Z"
   },
   "activity": {
     "days": 30,
@@ -200,7 +200,7 @@ window.DEANDRO_LASTFM_DATA = {
         "date": "2026-11-30",
         "label": "30 November",
         "shortLabel": "30 Nov",
-        "count": 6
+        "count": 19
       }
     ]
   },
@@ -208,27 +208,27 @@ window.DEANDRO_LASTFM_DATA = {
     "7day": {
       "artists": [
         {
-          "name": "Bert Jansch",
-          "playcount": 16,
-          "url": "https://www.last.fm/music/Bert+Jansch",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "Nick Drake",
           "playcount": 11,
           "url": "https://www.last.fm/music/Nick+Drake",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "George Harrison",
-          "playcount": 6,
-          "url": "https://www.last.fm/music/George+Harrison",
+          "name": "Bruce Springsteen",
+          "playcount": 8,
+          "url": "https://www.last.fm/music/Bruce+Springsteen",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "The Rolling Stones",
-          "playcount": 6,
-          "url": "https://www.last.fm/music/The+Rolling+Stones",
+          "name": "20/20",
+          "playcount": 5,
+          "url": "https://www.last.fm/music/20%2F20",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
+          "name": "George Harrison",
+          "playcount": 5,
+          "url": "https://www.last.fm/music/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -238,21 +238,9 @@ window.DEANDRO_LASTFM_DATA = {
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "Bob Dylan",
-          "playcount": 1,
-          "url": "https://www.last.fm/music/Bob+Dylan",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "Dominic Fike",
           "playcount": 1,
           "url": "https://www.last.fm/music/Dominic+Fike",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
-          "name": "Fleetwood Mac",
-          "playcount": 1,
-          "url": "https://www.last.fm/music/Fleetwood+Mac",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -264,11 +252,11 @@ window.DEANDRO_LASTFM_DATA = {
       ],
       "albums": [
         {
-          "name": "Bert Jansch",
-          "playcount": 15,
-          "url": "https://www.last.fm/music/Bert+Jansch/Bert+Jansch",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c438a3d32aac32863962a8cb7c018900.jpg",
-          "artist": "Bert Jansch"
+          "name": "Nebraska '82: Expanded Edition",
+          "playcount": 8,
+          "url": "https://www.last.fm/music/Bruce+Springsteen/Nebraska+%2782:+Expanded+Edition",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a193a151da4199693053419b9e30aedb.png",
+          "artist": "Bruce Springsteen"
         },
         {
           "name": "Bryter Layter",
@@ -278,11 +266,11 @@ window.DEANDRO_LASTFM_DATA = {
           "artist": "Nick Drake"
         },
         {
-          "name": "Between The Buttons (US Version)",
-          "playcount": 6,
-          "url": "https://www.last.fm/music/The+Rolling+Stones/Between+The+Buttons+(US+Version)",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4fd4a2a5b7b2620aff9a2ea29af65587.jpg",
-          "artist": "The Rolling Stones"
+          "name": "20/20",
+          "playcount": 5,
+          "url": "https://www.last.fm/music/20%2F20/20%2F20",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/740aa8bffc558b56aa01121790fc24f8.jpg",
+          "artist": "20/20"
         },
         {
           "name": "All Things Must Pass (50th Anniversary Edition)",
@@ -313,25 +301,18 @@ window.DEANDRO_LASTFM_DATA = {
           "artist": "The Beatles"
         },
         {
-          "name": "Bert at the BBC",
-          "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/Bert+at+the+BBC",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ab9a55715497c79ad0696583ff5e8c17.jpg",
-          "artist": "Bert Jansch"
-        },
-        {
-          "name": "John Wesley Harding",
-          "playcount": 1,
-          "url": "https://www.last.fm/music/Bob+Dylan/John+Wesley+Harding",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/08a9db76c8d1cb8e1087e81c910f1197.jpg",
-          "artist": "Bob Dylan"
-        },
-        {
           "name": "How To Quit Smoking",
           "playcount": 1,
           "url": "https://www.last.fm/music/Dominic+Fike/How+To+Quit+Smoking",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4e4e7bffcef9a4fb42371febf16b02ab.jpg",
           "artist": "Dominic Fike"
+        },
+        {
+          "name": "Crazy Rhythms",
+          "playcount": 1,
+          "url": "https://www.last.fm/music/The+Feelies/Crazy+Rhythms",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2482d82d56d840edaa40677f02741f41.png",
+          "artist": "The Feelies"
         }
       ],
       "tracks": [
@@ -343,67 +324,67 @@ window.DEANDRO_LASTFM_DATA = {
           "artist": "George Harrison"
         },
         {
-          "name": "Alice's Wonderland",
+          "name": "Cheri",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/Alice%27s+Wonderland",
+          "url": "https://www.last.fm/music/20%2F20/_/Cheri",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "20/20"
         },
         {
-          "name": "Angie",
+          "name": "Out of This Time",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/Angie",
+          "url": "https://www.last.fm/music/20%2F20/_/Out+of+This+Time",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "20/20"
         },
         {
-          "name": "Casbah",
+          "name": "Tell Me Why (Can't Understand You)",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/Casbah",
+          "url": "https://www.last.fm/music/20%2F20/_/Tell+Me+Why+(Can%27t+Understand+You)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "20/20"
         },
         {
-          "name": "Courting Blues",
+          "name": "Tonight We Fly",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/Courting+Blues",
+          "url": "https://www.last.fm/music/20%2F20/_/Tonight+We+Fly",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "20/20"
         },
         {
-          "name": "Do You Hear Me",
+          "name": "Yellow Pills",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/Do+You+Hear+Me",
+          "url": "https://www.last.fm/music/20%2F20/_/Yellow+Pills",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "20/20"
         },
         {
-          "name": "Dreams of Love",
+          "name": "Atlantic City",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/Dreams+of+Love",
+          "url": "https://www.last.fm/music/Bruce+Springsteen/_/Atlantic+City",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "Bruce Springsteen"
         },
         {
-          "name": "Finches",
+          "name": "Highway Patrolman",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/Finches",
+          "url": "https://www.last.fm/music/Bruce+Springsteen/_/Highway+Patrolman",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "Bruce Springsteen"
         },
         {
-          "name": "High Days",
+          "name": "Mansion on the Hill",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/High+Days",
+          "url": "https://www.last.fm/music/Bruce+Springsteen/_/Mansion+on+the+Hill",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "Bruce Springsteen"
         },
         {
-          "name": "I Have No Time",
+          "name": "My Father's House",
           "playcount": 1,
-          "url": "https://www.last.fm/music/Bert+Jansch/_/I+Have+No+Time",
+          "url": "https://www.last.fm/music/Bruce+Springsteen/_/My+Father%27s+House",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Bert Jansch"
+          "artist": "Bruce Springsteen"
         }
       ]
     },
@@ -422,12 +403,6 @@ window.DEANDRO_LASTFM_DATA = {
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "Nick Drake",
-          "playcount": 32,
-          "url": "https://www.last.fm/music/Nick+Drake",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "Talking Heads",
           "playcount": 29,
           "url": "https://www.last.fm/music/Talking+Heads",
@@ -440,21 +415,27 @@ window.DEANDRO_LASTFM_DATA = {
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "Devo",
-          "playcount": 22,
-          "url": "https://www.last.fm/music/Devo",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "George Harrison",
           "playcount": 22,
           "url": "https://www.last.fm/music/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
+          "name": "Nick Drake",
+          "playcount": 22,
+          "url": "https://www.last.fm/music/Nick+Drake",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
           "name": "Bob Dylan",
           "playcount": 17,
           "url": "https://www.last.fm/music/Bob+Dylan",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
+          "name": "Devo",
+          "playcount": 16,
+          "url": "https://www.last.fm/music/Devo",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -484,13 +465,6 @@ window.DEANDRO_LASTFM_DATA = {
           "url": "https://www.last.fm/music/Bert+Jansch/Bert+Jansch",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c438a3d32aac32863962a8cb7c018900.jpg",
           "artist": "Bert Jansch"
-        },
-        {
-          "name": "Five Leaves Left",
-          "playcount": 17,
-          "url": "https://www.last.fm/music/Nick+Drake/Five+Leaves+Left",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eb968db6df642125c2cec2d2b0042187.png",
-          "artist": "Nick Drake"
         },
         {
           "name": "Stop Making Sense (Live)",
@@ -540,6 +514,13 @@ window.DEANDRO_LASTFM_DATA = {
           "url": "https://www.last.fm/music/The+Kinks/Something+Else+By+The+Kinks",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/372350531b254be2ae150e01e4e69339.png",
           "artist": "The Kinks"
+        },
+        {
+          "name": "Green Hills",
+          "playcount": 10,
+          "url": "https://www.last.fm/music/The+Heavenly+Bodes/Green+Hills",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d7688a41557c5978c750e34af882d238.jpg",
+          "artist": "The Heavenly Bodes"
         }
       ],
       "tracks": [
@@ -566,7 +547,7 @@ window.DEANDRO_LASTFM_DATA = {
         },
         {
           "name": "Planet Earth",
-          "playcount": 5,
+          "playcount": 4,
           "url": "https://www.last.fm/music/Devo/_/Planet+Earth",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
           "artist": "Devo"
@@ -600,18 +581,18 @@ window.DEANDRO_LASTFM_DATA = {
           "artist": "Fleetwood Mac"
         },
         {
-          "name": "River Man",
+          "name": "Making Flippy Floppy (Live)",
           "playcount": 3,
-          "url": "https://www.last.fm/music/Nick+Drake/_/River+Man",
+          "url": "https://www.last.fm/music/Talking+Heads/_/Making+Flippy+Floppy+(Live)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Nick Drake"
+          "artist": "Talking Heads"
         },
         {
-          "name": "Three Hours",
+          "name": "The Ballad of John and Yoko",
           "playcount": 3,
-          "url": "https://www.last.fm/music/Nick+Drake/_/Three+Hours",
+          "url": "https://www.last.fm/music/The+Beatles/_/The+Ballad+of+John+and+Yoko",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Nick Drake"
+          "artist": "The Beatles"
         }
       ]
     },
@@ -619,7 +600,7 @@ window.DEANDRO_LASTFM_DATA = {
       "artists": [
         {
           "name": "George Harrison",
-          "playcount": 209,
+          "playcount": 201,
           "url": "https://www.last.fm/music/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -654,15 +635,15 @@ window.DEANDRO_LASTFM_DATA = {
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "Bob Dylan",
-          "playcount": 73,
-          "url": "https://www.last.fm/music/Bob+Dylan",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
           "name": "Van Morrison",
           "playcount": 71,
           "url": "https://www.last.fm/music/Van+Morrison",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
+          "name": "Bob Dylan",
+          "playcount": 66,
+          "url": "https://www.last.fm/music/Bob+Dylan",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -737,7 +718,7 @@ window.DEANDRO_LASTFM_DATA = {
         },
         {
           "name": "George Harrison",
-          "playcount": 45,
+          "playcount": 43,
           "url": "https://www.last.fm/music/George+Harrison/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f4ba34827a02bb18694b3824bfe531c4.png",
           "artist": "George Harrison"
@@ -827,7 +808,7 @@ window.DEANDRO_LASTFM_DATA = {
       "artists": [
         {
           "name": "George Harrison",
-          "playcount": 758,
+          "playcount": 741,
           "url": "https://www.last.fm/music/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -889,7 +870,7 @@ window.DEANDRO_LASTFM_DATA = {
       "albums": [
         {
           "name": "All Things Must Pass (50th Anniversary Edition)",
-          "playcount": 590,
+          "playcount": 573,
           "url": "https://www.last.fm/music/George+Harrison/All+Things+Must+Pass+(50th+Anniversary+Edition)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ef2f051ec67af04db771f7121d697c00.jpg",
           "artist": "George Harrison"
@@ -967,13 +948,6 @@ window.DEANDRO_LASTFM_DATA = {
           "artist": "The Easybeats"
         },
         {
-          "name": "Ballad of Sir Frankie Crisp (Let It Roll) [2020 Mix]",
-          "playcount": 76,
-          "url": "https://www.last.fm/music/George+Harrison/_/Ballad+of+Sir+Frankie+Crisp+(Let+It+Roll)+%5B2020+Mix%5D",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "George Harrison"
-        },
-        {
           "name": "My Sweet Lord (2020 Mix)",
           "playcount": 76,
           "url": "https://www.last.fm/music/George+Harrison/_/My+Sweet+Lord+(2020+Mix)",
@@ -981,8 +955,15 @@ window.DEANDRO_LASTFM_DATA = {
           "artist": "George Harrison"
         },
         {
+          "name": "Ballad of Sir Frankie Crisp (Let It Roll) [2020 Mix]",
+          "playcount": 64,
+          "url": "https://www.last.fm/music/George+Harrison/_/Ballad+of+Sir+Frankie+Crisp+(Let+It+Roll)+%5B2020+Mix%5D",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+          "artist": "George Harrison"
+        },
+        {
           "name": "Run Of The Mill (2020 Mix)",
-          "playcount": 51,
+          "playcount": 50,
           "url": "https://www.last.fm/music/George+Harrison/_/Run+Of+The+Mill+(2020+Mix)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
           "artist": "George Harrison"
@@ -1024,7 +1005,7 @@ window.DEANDRO_LASTFM_DATA = {
         },
         {
           "name": "If Not For You (2020 Mix)",
-          "playcount": 25,
+          "playcount": 24,
           "url": "https://www.last.fm/music/George+Harrison/_/If+Not+For+You+(2020+Mix)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
           "artist": "George Harrison"
@@ -1035,7 +1016,7 @@ window.DEANDRO_LASTFM_DATA = {
       "artists": [
         {
           "name": "George Harrison",
-          "playcount": 4002,
+          "playcount": 4000,
           "url": "https://www.last.fm/music/George+Harrison",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -1053,7 +1034,7 @@ window.DEANDRO_LASTFM_DATA = {
         },
         {
           "name": "The Beatles",
-          "playcount": 1070,
+          "playcount": 1033,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
