@@ -1,23 +1,23 @@
 {
   "status": "ready",
-  "generatedAt": "2026-11-30T00:08:03.638768Z",
+  "generatedAt": "2026-11-30T08:12:24.703203Z",
   "username": "Deandro",
   "profileUrl": "https://www.last.fm/user/Deandro",
   "user": {
-    "playcount": 28111,
+    "playcount": 28117,
     "artistCount": 396,
-    "albumCount": 1058,
-    "trackCount": 5211,
+    "albumCount": 1059,
+    "trackCount": 5212,
     "registeredAt": "2025-01-23T14:23:30Z"
   },
   "nowPlaying": {
-    "name": "Northern Sky",
+    "name": "Day Is Done",
     "artist": "Nick Drake",
-    "album": "Bryter Layter",
-    "url": "https://www.last.fm/music/Nick+Drake/_/Northern+Sky",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ad656836a06e4267858d105ddd13fe04.png",
+    "album": "Five Leaves Left",
+    "url": "https://www.last.fm/music/Nick+Drake/_/Day+Is+Done",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eb968db6df642125c2cec2d2b0042187.png",
     "nowPlaying": false,
-    "playedAt": "2026-11-27T03:05:15Z"
+    "playedAt": "2026-11-30T07:27:36Z"
   },
   "activity": {
     "days": 30,
@@ -200,7 +200,7 @@
         "date": "2026-11-30",
         "label": "30 November",
         "shortLabel": "30 Nov",
-        "count": 0
+        "count": 6
       }
     ]
   },
@@ -215,7 +215,7 @@
         },
         {
           "name": "Nick Drake",
-          "playcount": 7,
+          "playcount": 11,
           "url": "https://www.last.fm/music/Nick+Drake",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -233,7 +233,7 @@
         },
         {
           "name": "The Beatles",
-          "playcount": 3,
+          "playcount": 5,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -292,10 +292,24 @@
           "artist": "George Harrison"
         },
         {
+          "name": "Five Leaves Left",
+          "playcount": 4,
+          "url": "https://www.last.fm/music/Nick+Drake/Five+Leaves+Left",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eb968db6df642125c2cec2d2b0042187.png",
+          "artist": "Nick Drake"
+        },
+        {
           "name": "Revolver (2022 Mix)",
           "playcount": 3,
           "url": "https://www.last.fm/music/The+Beatles/Revolver+(2022+Mix)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fccd1b7e8d0cf56c16490619f8a22e90.jpg",
+          "artist": "The Beatles"
+        },
+        {
+          "name": "A Hard Day's Night (Remastered 2009)",
+          "playcount": 2,
+          "url": "https://www.last.fm/music/The+Beatles/A+Hard+Day%27s+Night+(Remastered+2009)",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ddafba2671c180c226a490326c7fdf8b.jpg",
           "artist": "The Beatles"
         },
         {
@@ -318,20 +332,6 @@
           "url": "https://www.last.fm/music/Dominic+Fike/How+To+Quit+Smoking",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4e4e7bffcef9a4fb42371febf16b02ab.jpg",
           "artist": "Dominic Fike"
-        },
-        {
-          "name": "Fleetwood Mac (Deluxe Edition)",
-          "playcount": 1,
-          "url": "https://www.last.fm/music/Fleetwood+Mac/Fleetwood+Mac+(Deluxe+Edition)",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a469de76deff33af6b7661a51db05c42.png",
-          "artist": "Fleetwood Mac"
-        },
-        {
-          "name": "All Things Must Pass (50th Anniversary)",
-          "playcount": 1,
-          "url": "https://www.last.fm/music/George+Harrison/All+Things+Must+Pass+(50th+Anniversary)",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/043e3c73ff943f5aafdc350f7616ac00.jpg",
-          "artist": "George Harrison"
         }
       ],
       "tracks": [
@@ -411,14 +411,8 @@
       "artists": [
         {
           "name": "The Beatles",
-          "playcount": 42,
+          "playcount": 44,
           "url": "https://www.last.fm/music/The+Beatles",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-        },
-        {
-          "name": "The Kinks",
-          "playcount": 38,
-          "url": "https://www.last.fm/music/The+Kinks",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -428,15 +422,15 @@
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "Talking Heads",
-          "playcount": 29,
-          "url": "https://www.last.fm/music/Talking+Heads",
+          "name": "Nick Drake",
+          "playcount": 32,
+          "url": "https://www.last.fm/music/Nick+Drake",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
-          "name": "Nick Drake",
-          "playcount": 28,
-          "url": "https://www.last.fm/music/Nick+Drake",
+          "name": "Talking Heads",
+          "playcount": 29,
+          "url": "https://www.last.fm/music/Talking+Heads",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
@@ -468,6 +462,12 @@
           "playcount": 13,
           "url": "https://www.last.fm/music/The+Velvet+Underground",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+        },
+        {
+          "name": "Dire Straits",
+          "playcount": 12,
+          "url": "https://www.last.fm/music/Dire+Straits",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         }
       ],
       "albums": [
@@ -479,13 +479,6 @@
           "artist": "Fleetwood Mac"
         },
         {
-          "name": "Something Else By The Kinks",
-          "playcount": 22,
-          "url": "https://www.last.fm/music/The+Kinks/Something+Else+By+The+Kinks",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/372350531b254be2ae150e01e4e69339.png",
-          "artist": "The Kinks"
-        },
-        {
           "name": "Bert Jansch",
           "playcount": 17,
           "url": "https://www.last.fm/music/Bert+Jansch/Bert+Jansch",
@@ -493,18 +486,18 @@
           "artist": "Bert Jansch"
         },
         {
+          "name": "Five Leaves Left",
+          "playcount": 17,
+          "url": "https://www.last.fm/music/Nick+Drake/Five+Leaves+Left",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eb968db6df642125c2cec2d2b0042187.png",
+          "artist": "Nick Drake"
+        },
+        {
           "name": "Stop Making Sense (Live)",
           "playcount": 17,
           "url": "https://www.last.fm/music/Talking+Heads/Stop+Making+Sense+(Live)",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/da3f1399afe7af93d8995529ab48667a.png",
           "artist": "Talking Heads"
-        },
-        {
-          "name": "The Kinks Are the Village Green Preservation Society",
-          "playcount": 16,
-          "url": "https://www.last.fm/music/The+Kinks/The+Kinks+Are+the+Village+Green+Preservation+Society",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f53795b2b0c428ea599dd9a8b337382a.jpg",
-          "artist": "The Kinks"
         },
         {
           "name": "Rubber Soul (Super Deluxe)",
@@ -521,13 +514,6 @@
           "artist": "Bert Jansch"
         },
         {
-          "name": "Five Leaves Left",
-          "playcount": 13,
-          "url": "https://www.last.fm/music/Nick+Drake/Five+Leaves+Left",
-          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/eb968db6df642125c2cec2d2b0042187.png",
-          "artist": "Nick Drake"
-        },
-        {
           "name": "New Morning",
           "playcount": 12,
           "url": "https://www.last.fm/music/Bob+Dylan/New+Morning",
@@ -540,6 +526,20 @@
           "url": "https://www.last.fm/music/Devo/Freedom+of+Choice+(2009+Remaster)+%5BDeluxe+Edition%5D",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1ea567d325c2cc0e04cb027ef3193a35.jpg",
           "artist": "Devo"
+        },
+        {
+          "name": "Doctrine of Love",
+          "playcount": 12,
+          "url": "https://www.last.fm/music/Jalen+Ngonda/Doctrine+of+Love",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/97eaf7cb0a8e76e45ebfeefd163bed03.png",
+          "artist": "Jalen Ngonda"
+        },
+        {
+          "name": "Something Else By The Kinks",
+          "playcount": 12,
+          "url": "https://www.last.fm/music/The+Kinks/Something+Else+By+The+Kinks",
+          "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/372350531b254be2ae150e01e4e69339.png",
+          "artist": "The Kinks"
         }
       ],
       "tracks": [
@@ -600,18 +600,18 @@
           "artist": "Fleetwood Mac"
         },
         {
-          "name": "Making Flippy Floppy (Live)",
+          "name": "River Man",
           "playcount": 3,
-          "url": "https://www.last.fm/music/Talking+Heads/_/Making+Flippy+Floppy+(Live)",
+          "url": "https://www.last.fm/music/Nick+Drake/_/River+Man",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "Talking Heads"
+          "artist": "Nick Drake"
         },
         {
-          "name": "The Ballad of John and Yoko",
+          "name": "Three Hours",
           "playcount": 3,
-          "url": "https://www.last.fm/music/The+Beatles/_/The+Ballad+of+John+and+Yoko",
+          "url": "https://www.last.fm/music/Nick+Drake/_/Three+Hours",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-          "artist": "The Beatles"
+          "artist": "Nick Drake"
         }
       ]
     },
@@ -625,7 +625,7 @@
         },
         {
           "name": "The Beatles",
-          "playcount": 173,
+          "playcount": 175,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -637,7 +637,7 @@
         },
         {
           "name": "Nick Drake",
-          "playcount": 124,
+          "playcount": 128,
           "url": "https://www.last.fm/music/Nick+Drake",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -833,13 +833,13 @@
         },
         {
           "name": "The Beatles",
-          "playcount": 432,
+          "playcount": 434,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
           "name": "Nick Drake",
-          "playcount": 265,
+          "playcount": 269,
           "url": "https://www.last.fm/music/Nick+Drake",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -1047,19 +1047,19 @@
         },
         {
           "name": "Bob Dylan",
-          "playcount": 1336,
+          "playcount": 1335,
           "url": "https://www.last.fm/music/Bob+Dylan",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
           "name": "The Beatles",
-          "playcount": 1097,
+          "playcount": 1070,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
         {
           "name": "Nick Drake",
-          "playcount": 766,
+          "playcount": 759,
           "url": "https://www.last.fm/music/Nick+Drake",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -1125,7 +1125,7 @@
         },
         {
           "name": "Pink Moon",
-          "playcount": 335,
+          "playcount": 324,
           "url": "https://www.last.fm/music/Nick+Drake/Pink+Moon",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/dc70139e0457a04d2749fe062647fc79.png",
           "artist": "Nick Drake"
@@ -1249,7 +1249,7 @@
         },
         {
           "name": "The Beatles",
-          "playcount": 2638,
+          "playcount": 2640,
           "url": "https://www.last.fm/music/The+Beatles",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
@@ -1291,7 +1291,7 @@
         },
         {
           "name": "Nick Drake",
-          "playcount": 907,
+          "playcount": 911,
           "url": "https://www.last.fm/music/Nick+Drake",
           "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
         },
