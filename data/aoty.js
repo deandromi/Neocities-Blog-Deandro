@@ -1,11 +1,11 @@
 window.DEANDRO_AOTY_DATA = {
   "status": "ready",
-  "generatedAt": "2026-12-02T03:09:29.038996Z",
+  "generatedAt": "2026-12-03T07:56:44.923639Z",
   "username": "deandro",
   "profileUrl": "https://www.albumoftheyear.org/user/deandro/",
   "reviewsUrl": "https://www.albumoftheyear.org/user/deandro/reviews/",
   "source": "wayback",
-  "capture": "20261202030906",
+  "capture": "20261203075403",
   "reviews": [
     {
       "id": 10772156,
