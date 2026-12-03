@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "generatedAt": "2026-12-02T02:01:23.760743Z",
+  "generatedAt": "2026-12-03T06:57:09.658402Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
     "rapid": {
-      "current": 788,
+      "current": 774,
       "best": 951,
       "wins": 87,
-      "losses": 76,
+      "losses": 78,
       "draws": 6
     },
     "blitz": {
@@ -34,6 +34,40 @@
     }
   },
   "recentGames": [
+    {
+      "id": "188539232284",
+      "url": "https://www.chess.com/game/live/188539232284",
+      "date": "2026-12-02T14:32:07Z",
+      "player": "Deandro_M",
+      "opponent": "proqayyim",
+      "color": "black",
+      "rating": 774,
+      "opponentRating": 879,
+      "result": "loss",
+      "termination": "resigned",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Pirc Defense Main Line",
+      "accuracy": 83.3,
+      "fen": "8/2pQ4/4pkp1/7p/3p4/3B4/PPP3PP/2K2N2 b - - 0 24"
+    },
+    {
+      "id": "188538409068",
+      "url": "https://www.chess.com/game/live/188538409068",
+      "date": "2026-12-02T14:18:02Z",
+      "player": "Deandro_M",
+      "opponent": "Elodog",
+      "color": "white",
+      "rating": 781,
+      "opponentRating": 867,
+      "result": "loss",
+      "termination": "resigned",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Queens Pawn Opening Accelerated London System 2...e6 3.e3",
+      "accuracy": 75.4,
+      "fen": "3r1rk1/2p2pp1/p1n2q1p/1p2N3/1Pb1R3/P6P/1Kp2PP1/3R4 w - - 0 28"
+    },
     {
       "id": "188486275896",
       "url": "https://www.chess.com/game/live/188486275896",
@@ -67,40 +101,6 @@
       "opening": "Queens Pawn Opening Accelerated London System 2...Nc6",
       "accuracy": 70.1,
       "fen": "8/8/4b3/7K/1k6/8/8/8 b - - 0 66"
-    },
-    {
-      "id": "188437216950",
-      "url": "https://www.chess.com/game/live/188437216950",
-      "date": "2026-12-01T09:46:24Z",
-      "player": "Deandro_M",
-      "opponent": "SereneChuck",
-      "color": "white",
-      "rating": 798,
-      "opponentRating": 785,
-      "result": "win",
-      "termination": "checkmated",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Bg4 4.e3",
-      "accuracy": 76.1,
-      "fen": "r4rk1/1p2q1nQ/p3p3/3pN1P1/2pP2K1/2P1pP2/PP6/1R5R b - - 0 32"
-    },
-    {
-      "id": "188436817740",
-      "url": "https://www.chess.com/game/live/188436817740",
-      "date": "2026-12-01T09:23:10Z",
-      "player": "Deandro_M",
-      "opponent": "bulatungtung",
-      "color": "black",
-      "rating": 788,
-      "opponentRating": 615,
-      "result": "win",
-      "termination": "abandoned",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Sicilian Defense",
-      "accuracy": 93.0,
-      "fen": "r3kb1r/pp1b1ppp/4q3/2p5/8/8/PP1P1nPP/n1B2K2 w kq - 0 16"
     }
   ],
   "featuredGames": [
