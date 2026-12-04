@@ -1,9 +1,15 @@
 window.DEANDRO_PINTEREST_DATA = {
   "status": "ready",
-  "generatedAt": "2026-12-03T08:18:30.393121Z",
+  "generatedAt": "2026-12-04T08:10:37.375140Z",
   "username": "Deandro2011",
   "profileUrl": "https://www.pinterest.com/Deandro2011/",
   "pins": [
+    {
+      "id": "1018306165768178532",
+      "url": "https://www.pinterest.com/pin/1018306165768178532/",
+      "image": "https://i.pinimg.com/474x/bf/f7/f8/bff7f8a7bec87b13142bef6a95131c6a.jpg",
+      "date": "2026-12-03T18:15:48Z"
+    },
     {
       "id": "1018306165768128556",
       "url": "https://www.pinterest.com/pin/1018306165768128556/",
