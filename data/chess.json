@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "generatedAt": "2026-12-07T07:47:43.875978Z",
+  "generatedAt": "2026-12-08T01:48:10.470251Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
     "rapid": {
-      "current": 776,
+      "current": 784,
       "best": 951,
-      "wins": 88,
+      "wins": 89,
       "losses": 79,
       "draws": 6
     },
@@ -34,6 +34,23 @@
     }
   },
   "recentGames": [
+    {
+      "id": "188960453256",
+      "url": "https://www.chess.com/game/live/188960453256",
+      "date": "2026-12-07T14:22:43Z",
+      "player": "Deandro_M",
+      "opponent": "l0o2",
+      "color": "white",
+      "rating": 784,
+      "opponentRating": 744,
+      "result": "win",
+      "termination": "resigned",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Nimzowitsch Larsen Attack Classical Variation 2.Bb2 Bf5 3.Nf3",
+      "accuracy": 74.5,
+      "fen": "6k1/8/p7/1p6/6Q1/1P3rP1/P4P1P/6K1 b - - 1 36"
+    },
     {
       "id": "188694292974",
       "url": "https://www.chess.com/game/live/188694292974",
@@ -84,23 +101,6 @@
       "opening": "Pirc Defense Main Line",
       "accuracy": 83.3,
       "fen": "8/2pQ4/4pkp1/7p/3p4/3B4/PPP3PP/2K2N2 b - - 0 24"
-    },
-    {
-      "id": "188538409068",
-      "url": "https://www.chess.com/game/live/188538409068",
-      "date": "2026-12-02T14:18:02Z",
-      "player": "Deandro_M",
-      "opponent": "Elodog",
-      "color": "white",
-      "rating": 781,
-      "opponentRating": 867,
-      "result": "loss",
-      "termination": "resigned",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Queens Pawn Opening Accelerated London System 2...e6 3.e3",
-      "accuracy": 75.4,
-      "fen": "3r1rk1/2p2pp1/p1n2q1p/1p2N3/1Pb1R3/P6P/1Kp2PP1/3R4 w - - 0 28"
     }
   ],
   "featuredGames": [
