@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "generatedAt": "2026-12-09T03:37:46.219620Z",
+  "generatedAt": "2026-12-09T20:35:19.912200Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
@@ -26,14 +26,31 @@
       "draws": 0
     },
     "daily": {
-      "current": 836,
+      "current": 858,
       "best": 1200,
-      "wins": 15,
+      "wins": 16,
       "losses": 23,
       "draws": 1
     }
   },
   "recentGames": [
+    {
+      "id": "1077544930",
+      "url": "https://www.chess.com/game/daily/1077544930",
+      "date": "2026-12-09T09:55:29Z",
+      "player": "Deandro_M",
+      "opponent": "Olivierb90",
+      "color": "white",
+      "rating": 858,
+      "opponentRating": 814,
+      "result": "win",
+      "termination": "checkmated",
+      "timeClass": "daily",
+      "timeControl": "1/259200",
+      "opening": "Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Bg4 4.e3",
+      "accuracy": 78.2,
+      "fen": "r2qkb1r/ppp2Q2/6p1/3pN3/3Pn3/2P1P3/PP3PPP/RN2K2R b KQkq - 0 13"
+    },
     {
       "id": "188960453256",
       "url": "https://www.chess.com/game/live/188960453256",
@@ -84,23 +101,6 @@
       "opening": "Queens Pawn Opening Horwitz Defense 2.Bf4",
       "accuracy": 55.8,
       "fen": "8/3k1ppp/8/2B2p2/R2P4/3nPN1P/5PPK/8 b - - 0 35"
-    },
-    {
-      "id": "188539232284",
-      "url": "https://www.chess.com/game/live/188539232284",
-      "date": "2026-12-02T14:32:07Z",
-      "player": "Deandro_M",
-      "opponent": "proqayyim",
-      "color": "black",
-      "rating": 774,
-      "opponentRating": 879,
-      "result": "loss",
-      "termination": "resigned",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Pirc Defense Main Line",
-      "accuracy": 83.3,
-      "fen": "8/2pQ4/4pkp1/7p/3p4/3B4/PPP3PP/2K2N2 b - - 0 24"
     }
   ],
   "featuredGames": [
