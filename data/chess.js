@@ -1,13 +1,13 @@
 window.DEANDRO_CHESS_DATA = {
   "status": "ready",
-  "generatedAt": "2026-12-18T12:28:24.175634Z",
+  "generatedAt": "2026-12-18T21:50:19.308651Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
     "rapid": {
-      "current": 794,
+      "current": 803,
       "best": 951,
-      "wins": 91,
+      "wins": 92,
       "losses": 80,
       "draws": 7
     },
@@ -34,6 +34,23 @@ window.DEANDRO_CHESS_DATA = {
     }
   },
   "recentGames": [
+    {
+      "id": "190053511968",
+      "url": "https://www.chess.com/game/live/190053511968",
+      "date": "2026-12-18T16:53:33Z",
+      "player": "Deandro_M",
+      "opponent": "888Infinity88",
+      "color": "white",
+      "rating": 803,
+      "opponentRating": 797,
+      "result": "win",
+      "termination": "checkmated",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Queens Pawn Opening Horwitz Defense...3.Bf4 Nf6 4.e3 Be7",
+      "accuracy": 81.1,
+      "fen": "r7/pb1Q4/1p1k4/5B2/1P1P4/8/P4PPK/4q3 b - - 0 24"
+    },
     {
       "id": "189833164084",
       "url": "https://www.chess.com/game/live/189833164084",
@@ -84,23 +101,6 @@ window.DEANDRO_CHESS_DATA = {
       "opening": "Queens Pawn Opening Pseudo Catalan Variation...5.O O O O 6.c4 c6",
       "accuracy": 61.2,
       "fen": "6k1/pR3p1p/6p1/1B6/P6N/6PP/4PPK1/3r4 b - - 0 29"
-    },
-    {
-      "id": "189826297396",
-      "url": "https://www.chess.com/game/live/189826297396",
-      "date": "2026-12-16T14:12:50Z",
-      "player": "Deandro_M",
-      "opponent": "Laranjinho7",
-      "color": "black",
-      "rating": 784,
-      "opponentRating": 787,
-      "result": "draw",
-      "termination": "repetition",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Sicilian Defense Old Sicilian Variation 3.Bc4 e6 4.O O",
-      "accuracy": 64.1,
-      "fen": "8/6bk/3Q2p1/3Pp2p/4p3/R7/K1q4P/8 w - - 18 47"
     }
   ],
   "featuredGames": [
