@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "generatedAt": "2026-12-20T21:26:14.457139Z",
+  "generatedAt": "2026-12-21T14:54:07.173769Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
     "rapid": {
-      "current": 803,
+      "current": 787,
       "best": 951,
       "wins": 92,
-      "losses": 80,
+      "losses": 82,
       "draws": 7
     },
     "blitz": {
@@ -34,6 +34,40 @@
     }
   },
   "recentGames": [
+    {
+      "id": "190334519928",
+      "url": "https://www.chess.com/game/live/190334519928",
+      "date": "2026-12-21T12:36:00Z",
+      "player": "Deandro_M",
+      "opponent": "hsteini",
+      "color": "black",
+      "rating": 787,
+      "opponentRating": 823,
+      "result": "loss",
+      "termination": "resigned",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Sicilian Defense French Variation 3.Nc3 Nc6 4.Bb5 Nge7",
+      "accuracy": 74.7,
+      "fen": "r1bqk2r/1p3p1p/p1P1p1p1/8/8/2PBQ3/P1P2PPP/R1B2RK1 b kq - 0 13"
+    },
+    {
+      "id": "190332254136",
+      "url": "https://www.chess.com/game/live/190332254136",
+      "date": "2026-12-21T12:28:52Z",
+      "player": "Deandro_M",
+      "opponent": "ESPSSP",
+      "color": "white",
+      "rating": 795,
+      "opponentRating": 829,
+      "result": "loss",
+      "termination": "resigned",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4",
+      "accuracy": 68.1,
+      "fen": "6k1/7p/6b1/3p1pP1/2pP1P2/2q5/7K/5R2 w - - 0 38"
+    },
     {
       "id": "190053511968",
       "url": "https://www.chess.com/game/live/190053511968",
@@ -67,40 +101,6 @@
       "opening": "French Defense Tarrasch Open Suchting Line 4...Nc6 5.Ngf3",
       "accuracy": 71.8,
       "fen": "8/6pk/5p2/1p3N1p/5N2/1P3PPK/3r3r/8 w - - 0 36"
-    },
-    {
-      "id": "189830810644",
-      "url": "https://www.chess.com/game/live/189830810644",
-      "date": "2026-12-16T15:00:18Z",
-      "player": "Deandro_M",
-      "opponent": "Herwansyahh",
-      "color": "white",
-      "rating": 786,
-      "opponentRating": 812,
-      "result": "win",
-      "termination": "checkmated",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Kings Fianchetto Opening 1...e5 2.Bg2 d5",
-      "accuracy": 92.7,
-      "fen": "4R1k1/p4ppp/2p2q2/8/8/6P1/PP3P1P/R1B3K1 b - - 0 22"
-    },
-    {
-      "id": "189828733850",
-      "url": "https://www.chess.com/game/live/189828733850",
-      "date": "2026-12-16T14:38:16Z",
-      "player": "Deandro_M",
-      "opponent": "abubaker-90",
-      "color": "black",
-      "rating": 776,
-      "opponentRating": 838,
-      "result": "loss",
-      "termination": "resigned",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Queens Pawn Opening Pseudo Catalan Variation...5.O O O O 6.c4 c6",
-      "accuracy": 61.2,
-      "fen": "6k1/pR3p1p/6p1/1B6/P6N/6PP/4PPK1/3r4 b - - 0 29"
     }
   ],
   "featuredGames": [
