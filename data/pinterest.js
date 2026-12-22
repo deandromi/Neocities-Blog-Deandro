@@ -1,9 +1,15 @@
 window.DEANDRO_PINTEREST_DATA = {
   "status": "ready",
-  "generatedAt": "2026-12-22T01:00:34.666655Z",
+  "generatedAt": "2026-12-22T14:38:45.976774Z",
   "username": "Deandro2011",
   "profileUrl": "https://www.pinterest.com/Deandro2011/",
   "pins": [
+    {
+      "id": "1018306165768711363",
+      "url": "https://www.pinterest.com/pin/1018306165768711363/",
+      "image": "https://i.pinimg.com/474x/b2/c5/5e/b2c55e3cdf7d485ec8d9b56df9dc983e.jpg",
+      "date": "2026-12-22T10:06:40Z"
+    },
     {
       "id": "1018306165768383925",
       "url": "https://www.pinterest.com/pin/1018306165768383925/",
@@ -297,12 +303,6 @@ window.DEANDRO_PINTEREST_DATA = {
       "url": "https://www.pinterest.com/pin/1018306165767062838/",
       "image": "https://i.pinimg.com/474x/99/35/a8/9935a89c33d5db1d825faf963b0b28b4.jpg",
       "date": "2026-10-26T09:54:35Z"
-    },
-    {
-      "id": "1018306165767062836",
-      "url": "https://www.pinterest.com/pin/1018306165767062836/",
-      "image": "https://i.pinimg.com/474x/34/0a/df/340adf1057a9aa9c4eb08e5fb3ffeffa.jpg",
-      "date": "2026-10-26T09:54:31Z"
     }
   ]
 };
