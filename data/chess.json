@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "generatedAt": "2026-12-31T05:59:27.705308Z",
+  "generatedAt": "2026-12-31T14:16:57.509345Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
     "rapid": {
-      "current": 782,
+      "current": 783,
       "best": 951,
-      "wins": 95,
-      "losses": 85,
+      "wins": 96,
+      "losses": 86,
       "draws": 7
     },
     "blitz": {
@@ -34,6 +34,40 @@
     }
   },
   "recentGames": [
+    {
+      "id": "191407296368",
+      "url": "https://www.chess.com/game/live/191407296368",
+      "date": "2026-12-31T14:09:59Z",
+      "player": "Deandro_M",
+      "opponent": "adilbx3",
+      "color": "white",
+      "rating": 783,
+      "opponentRating": 754,
+      "result": "win",
+      "termination": "checkmated",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Englund Gambit",
+      "accuracy": 54.2,
+      "fen": "4R1k1/p5pp/1p6/2r1P1K1/6P1/8/7r/5R2 b - - 0 40"
+    },
+    {
+      "id": "191405531054",
+      "url": "https://www.chess.com/game/live/191405531054",
+      "date": "2026-12-31T13:36:24Z",
+      "player": "Deandro_M",
+      "opponent": "riz411",
+      "color": "white",
+      "rating": 775,
+      "opponentRating": 827,
+      "result": "loss",
+      "termination": "resigned",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Queens Pawn Opening Zukertort Chigorin Variation 3.Bf4 Bf5",
+      "accuracy": 65.0,
+      "fen": "6k1/p1Pb1pp1/2r4p/8/5K1P/8/8/8 w - - 2 39"
+    },
     {
       "id": "191335658972",
       "url": "https://www.chess.com/game/live/191335658972",
@@ -67,40 +101,6 @@
       "opening": "Queens Pawn Opening Accelerated London Steinitz Countergambit 3.e3 Nc6 4.Nf3",
       "accuracy": 65.2,
       "fen": "8/5ppk/7p/8/2R1P3/2P1nP1P/1r4P1/5K2 w - - 1 41"
-    },
-    {
-      "id": "191309767758",
-      "url": "https://www.chess.com/game/live/191309767758",
-      "date": "2026-12-30T16:42:17Z",
-      "player": "Deandro_M",
-      "opponent": "kakamoi07",
-      "color": "black",
-      "rating": 789,
-      "opponentRating": 807,
-      "result": "loss",
-      "termination": "checkmated",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Sicilian Defense Old Sicilian Variation 3.Bc4 e6 4.Nc3",
-      "accuracy": 43.9,
-      "fen": "4k3/8/3Q2B1/3p4/2pP4/2q1BK2/1p6/8 b - - 4 51"
-    },
-    {
-      "id": "191283665732",
-      "url": "https://www.chess.com/game/live/191283665732",
-      "date": "2026-12-30T11:35:02Z",
-      "player": "Deandro_M",
-      "opponent": "skskyyyyy",
-      "color": "black",
-      "rating": 797,
-      "opponentRating": 806,
-      "result": "loss",
-      "termination": "resigned",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Sicilian Defense Cowboy Attack 2...e6 3.Bb2 Nc6",
-      "accuracy": 78.9,
-      "fen": "r1br4/1k1p3R/p2Qp3/8/1pqpP3/1P1P4/3RKPP1/5B2 w - - 0 31"
     }
   ],
   "featuredGames": [
