@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "generatedAt": "2027-01-01T06:31:09.620750Z",
+  "generatedAt": "2027-01-01T19:43:45.269965Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
@@ -48,7 +48,7 @@
       "timeClass": "rapid",
       "timeControl": "900+10",
       "opening": "Sicilian Defense Old Sicilian Variation 3.Bc4 e6 4.Nc3",
-      "accuracy": null,
+      "accuracy": 62.6,
       "fen": "8/pk6/5Q2/7R/p7/8/1P3P2/6K1 w - - 18 67"
     },
     {
