@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "generatedAt": "2027-01-02T05:51:30.954590Z",
+  "generatedAt": "2027-01-02T13:28:14.386920Z",
   "username": "deandro_m",
   "profileUrl": "https://www.chess.com/member/Deandro_M",
   "ratings": {
     "rapid": {
       "current": 754,
       "best": 951,
-      "wins": 97,
-      "losses": 91,
+      "wins": 98,
+      "losses": 92,
       "draws": 8
     },
     "blitz": {
@@ -34,6 +34,40 @@
     }
   },
   "recentGames": [
+    {
+      "id": "191619169400",
+      "url": "https://www.chess.com/game/live/191619169400",
+      "date": "2027-01-02T12:55:00Z",
+      "player": "Deandro_M",
+      "opponent": "nicholesky314",
+      "color": "white",
+      "rating": 754,
+      "opponentRating": 721,
+      "result": "win",
+      "termination": "checkmated",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Queens Gambit Accepted Old Variation 3...Nf6 4.Bxc4 e6 5.Nc3",
+      "accuracy": 69.3,
+      "fen": "1R3k2/r4ppp/8/3Pp1Bn/8/8/4b2P/6K1 b - - 1 28"
+    },
+    {
+      "id": "191617017790",
+      "url": "https://www.chess.com/game/live/191617017790",
+      "date": "2027-01-02T12:28:50Z",
+      "player": "Deandro_M",
+      "opponent": "mmorei_PL",
+      "color": "black",
+      "rating": 746,
+      "opponentRating": 777,
+      "result": "loss",
+      "termination": "checkmated",
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "opening": "Sicilian Defense French Variation 3.Nc3 Nc6",
+      "accuracy": 72.7,
+      "fen": "1r1q2kQ/5p1p/pp4p1/2p2n2/1PP5/6P1/PB2rPBP/3q1RK1 b - - 1 25"
+    },
     {
       "id": "191569889718",
       "url": "https://www.chess.com/game/live/191569889718",
@@ -67,40 +101,6 @@
       "opening": "Van Geet Opening Reversed Nimzowitsch Napoleon Attack",
       "accuracy": 84.2,
       "fen": "r6k/pp3r1p/2p3b1/3p4/3N4/P7/1P6/K5R1 w - - 0 29"
-    },
-    {
-      "id": "191565382530",
-      "url": "https://www.chess.com/game/live/191565382530",
-      "date": "2027-01-01T22:51:26Z",
-      "player": "Deandro_M",
-      "opponent": "gozebore",
-      "color": "white",
-      "rating": 746,
-      "opponentRating": 785,
-      "result": "loss",
-      "termination": "resigned",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Queens Gambit Accepted Old Variation 3...e5 4.Bxc4 exd4 5.exd4",
-      "accuracy": 74.0,
-      "fen": "r5k1/p3Rpp1/1pp1b2p/P7/3q1P2/6P1/7K/4Q3 w - - 0 33"
-    },
-    {
-      "id": "191445299704",
-      "url": "https://www.chess.com/game/live/191445299704",
-      "date": "2026-12-31T20:30:49Z",
-      "player": "Deandro_M",
-      "opponent": "Loksoni12323",
-      "color": "black",
-      "rating": 753,
-      "opponentRating": 766,
-      "result": "loss",
-      "termination": "resigned",
-      "timeClass": "rapid",
-      "timeControl": "900+10",
-      "opening": "Sicilian Defense Old Sicilian Variation 3.Bc4 e6 4.Nc3",
-      "accuracy": 62.6,
-      "fen": "8/pk6/5Q2/7R/p7/8/1P3P2/6K1 w - - 18 67"
     }
   ],
   "featuredGames": [
